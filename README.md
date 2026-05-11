@@ -1,1 +1,1 @@
-# party-wipe
+# Party Wipe - Raid Die Repeat
